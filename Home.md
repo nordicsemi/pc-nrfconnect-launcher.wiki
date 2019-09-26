@@ -1,26 +1,3 @@
-## nRF Connect app development
+**This page was replaced by https://nordicsemiconductor.github.io/pc-nrfconnect-docs/, please go there instead.**
 
-### Basics
-
-* [[Getting started]]
-* [[Configuration]]
-* [[Supported apps]]
-* [[Contributing]]
-
-
-### API
-
-* [[API reference]]
-  * [[Component decoration|API reference#component decoration]]
-  * [[Dispatching actions|API reference#dispatching actions]]
-  * [[Passing information from state to components|API reference#passing information from state to components]]
-  * [[Intercepting actions with middleware|API reference#intercepting actions with middleware]]
-  * [[Adding information to state|API reference#adding information to state]]
-* [[Modules]]
-
-### Examples
-
-* [[Adding navigation menu items]]
-* [[Opening selected device]]
-* [[Programming selected device]]
-* [[Using Bluetooth® low energy driver]]
+(I tried to correct all links to this wiki. But if you came here through an outdated link, then please tell me about it at Marko.Schulz@nordicsemi.no, so that I correct that link too.)
