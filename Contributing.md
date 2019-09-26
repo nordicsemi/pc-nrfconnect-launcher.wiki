@@ -1,3 +1,3 @@
-## Contributing
+**This page was replaced by https://nordicsemiconductor.github.io/pc-nrfconnect-docs/contributing, please go there instead.**
 
-Feel free to file code related issues on GitHub Issues and/or submit a pull request. In order to accept your pull request, we need you to sign our Contributor License Agreement (CLA). You will see instructions for doing this after having submitted your first pull request. You only need to sign the CLA once, so if you have already done it for another project in the NordicSemiconductor organization, you are good to go.
+(I tried to correct all links to this wiki. But if you came here through an outdated link, then please tell me about it at Marko.Schulz@nordicsemi.no, so that I correct that link too.)
